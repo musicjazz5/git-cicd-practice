@@ -20,3 +20,7 @@ def test_divide():
 def test_greet():
 
     assert greet("Jazz") == "你好，Jazz！"
+
+def test_divide_by_zero():
+    with pytest.raises(ValueError, match="不能除以 0"):
+        divide(10, 0)
