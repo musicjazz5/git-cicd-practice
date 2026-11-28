@@ -19,4 +19,4 @@ def divide(a, b):
 
 
 def greet(name):
-    return f"Hello, {name}!"
+    return f"你好，{name}！"
