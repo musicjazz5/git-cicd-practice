@@ -18,4 +18,5 @@ def test_divide():
 
 
 def test_greet():
+
     assert greet("Jazz") == "你好，Jazz！"
